@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import Header from "./components/Header";
 import Home from "./components/Home";
 import CryptoStatsSection from "./components/small/CryptoStatsSection";
